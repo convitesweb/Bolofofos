@@ -1,0 +1,450 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0px;
+    margin: 0px;
+    background: #defffc;
+    background: -webkit-linear-gradient(180deg, rgba(222, 255, 252, 1) 0%, rgba(255, 255, 168, 1) 100%);
+    background: -moz-linear-gradient(180deg, rgba(222, 255, 252, 1) 0%, rgba(255, 255, 168, 1) 100%);
+    background: linear-gradient(180deg, rgba(222, 255, 252, 1) 0%, rgba(255, 255, 168, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#DEFFFC", endColorstr="#FFFFA8", GradientType=0);
+    font-family: 'Fredoka', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Fundo no rodapé */
+.fundo-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: -100px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Container principal */
+.container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    padding-bottom: 50px;
+    max-width: 100%;
+}
+
+/* Topo */
+.topo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.topo-img {
+    width: 90%;
+    max-width: 350px;
+    animation: expandir 3s ease-in-out infinite;
+}
+
+@keyframes expandir {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.03);
+    }
+}
+
+/* Nuvens de Fundo */
+.nuvens-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.nuvem-bg {
+    position: absolute;
+    opacity: 0.5;
+    filter: blur(3px);
+    height: auto;
+}
+
+/* Principal - Bolofofos */
+.principal {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.bolofofos-img {
+    width: 85%;
+    max-width: 320px;
+    animation: pular-suave 2s ease-in-out infinite;
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes pular-suave {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Nome */
+.nome {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.nome-img {
+    width: 70%;
+    max-width: 280px;
+}
+
+/* Texto do Convite */
+.convite-texto {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 30px;
+}
+
+.convite-texto p {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #5a3d7a;
+    line-height: 1.5;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+/* KPIs */
+.kpis {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.kpi {
+    flex: 1;
+    max-width: 120px;
+    display: flex;
+    justify-content: center;
+}
+
+.kpi-img {
+    width: 100%;
+    max-width: 110px;
+    animation: pular-kpi 1.5s ease-in-out infinite;
+}
+
+.kpi:nth-child(1) .kpi-img {
+    animation-delay: 0s;
+}
+
+.kpi:nth-child(2) .kpi-img {
+    animation-delay: 0.2s;
+}
+
+.kpi:nth-child(3) .kpi-img {
+    animation-delay: 0.4s;
+}
+
+@keyframes pular-kpi {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Botoes */
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 50px;
+}
+
+.btn {
+    padding: 18px 25px;
+    border: none;
+    border-radius: 50px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn-confirmar {
+    background: linear-gradient(135deg, #ff6b9d, #ff8a80);
+    color: white;
+}
+
+.btn-confirmar:hover {
+    background: linear-gradient(135deg, #ff8a80, #ff6b9d);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+}
+
+.btn-info {
+    background: linear-gradient(135deg, #64b5f6, #42a5f5);
+    color: white;
+}
+
+.btn-info:hover {
+    background: linear-gradient(135deg, #42a5f5, #64b5f6);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(100, 181, 246, 0.4);
+}
+
+.btn-curiosidades {
+    background: linear-gradient(135deg, #81c784, #66bb6a);
+    color: white;
+}
+
+.btn-curiosidades:hover {
+    background: linear-gradient(135deg, #66bb6a, #81c784);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(129, 199, 132, 0.4);
+}
+
+/* Contador Regressivo */
+.contador {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 25px 20px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 320px;
+}
+
+.contador-titulo {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #5a3d7a;
+    margin: 0 0 15px 0;
+}
+
+.contador-items {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.contador-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #ff6b9d, #ff8a80);
+    border-radius: 12px;
+    padding: 12px 10px;
+    min-width: 60px;
+    box-shadow: 0 3px 10px rgba(255, 107, 157, 0.3);
+}
+
+.contador-numero {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1;
+}
+
+.contador-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+/* Botão de Som */
+.btn-som {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: linear-gradient(135deg, #ff6b9d, #ff8a80);
+    border-radius: 50px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(255, 107, 157, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-som:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 107, 157, 0.5);
+}
+
+.btn-som.playing {
+    padding: 12px 16px;
+}
+
+.btn-som.playing .som-texto {
+    display: none;
+}
+
+.som-icon {
+    font-size: 1.3rem;
+}
+
+.som-texto {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: white;
+    white-space: nowrap;
+}
+
+.btn-som.muted {
+    background: linear-gradient(135deg, #9e9e9e, #757575);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Polvos Animados Subindo */
+.polvo-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.polvo-wrapper {
+    position: absolute;
+    bottom: -100px;
+    width: 60px;
+    animation: subir-tela 8s linear forwards;
+}
+
+.polvo-wrapper .polvo {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.polvo-wrapper .polvo-1 {
+    animation: fade-polvo-1 1.2s ease-in-out infinite;
+}
+
+.polvo-wrapper .polvo-2 {
+    animation: fade-polvo-2 1.2s ease-in-out infinite;
+}
+
+@keyframes subir-tela {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-120vh);
+    }
+}
+
+@keyframes fade-polvo-1 {
+    0%, 45% {
+        opacity: 1;
+    }
+    50%, 95% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes fade-polvo-2 {
+    0%, 45% {
+        opacity: 0;
+    }
+    50%, 95% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Responsividade */
+@media (max-width: 380px) {
+    .convite-texto p {
+        font-size: 1.1rem;
+    }
+
+    .kpi-img {
+        max-width: 90px;
+    }
+
+    .btn {
+        font-size: 1rem;
+        padding: 15px 20px;
+    }
+
+}
+
+@media (min-width: 500px) {
+    .topo-img {
+        max-width: 400px;
+    }
+
+    .bolofofos-img {
+        max-width: 380px;
+    }
+
+    .nome-img {
+        max-width: 320px;
+    }
+
+    .kpi-img {
+        max-width: 130px;
+    }
+
+    .convite-texto p {
+        font-size: 1.5rem;
+    }
+
+    .botoes {
+        max-width: 350px;
+    }
+}

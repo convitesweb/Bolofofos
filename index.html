@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festinha Maria Liz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Nuvens de Fundo -->
+    <div class="nuvens-container" id="nuvens-container"></div>
+
+    <div class="container">
+        <!-- Topo -->
+        <div class="topo">
+            <img src="imagens/topo.png" alt="Topo Bolofofos" class="topo-img">
+        </div>
+
+        <!-- Imagem Principal -->
+        <div class="principal">
+            <img src="imagens/bolofofos.png" alt="Bolofofos" class="bolofofos-img">
+        </div>
+
+        <!-- Nome -->
+        <div class="nome">
+            <img src="imagens/nome.png" alt="Nome" class="nome-img">
+        </div>
+
+        <!-- Texto Convite -->
+        <div class="convite-texto">
+            <p>Você está sendo oficialmente convidado para minha festinha de 1 aninho.</p>
+        </div>
+
+        <!-- KPIs -->
+        <div class="kpis">
+            <div class="kpi">
+                <img src="imagens/data.png" alt="Data" class="kpi-img">
+            </div>
+            <div class="kpi">
+                <img src="imagens/local.png" alt="Local" class="kpi-img">
+            </div>
+            <div class="kpi">
+                <img src="imagens/hora.png" alt="Hora" class="kpi-img">
+            </div>
+        </div>
+
+        <!-- Botões -->
+        <div class="botoes">
+            <button class="btn btn-confirmar">Confirmar Presença</button>
+            <button class="btn btn-info">Informações Importantes</button>
+            <button class="btn btn-curiosidades">Curiosidades</button>
+        </div>
+
+        <!-- Contador Regressivo -->
+        <div class="contador">
+            <p class="contador-titulo">Falta pouco para a festa!</p>
+            <div class="contador-items">
+                <div class="contador-item">
+                    <span class="contador-numero" id="dias">00</span>
+                    <span class="contador-label">Dias</span>
+                </div>
+                <div class="contador-item">
+                    <span class="contador-numero" id="horas">00</span>
+                    <span class="contador-label">Horas</span>
+                </div>
+                <div class="contador-item">
+                    <span class="contador-numero" id="minutos">00</span>
+                    <span class="contador-label">Min</span>
+                </div>
+                <div class="contador-item">
+                    <span class="contador-numero" id="segundos">00</span>
+                    <span class="contador-label">Seg</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Polvos Animados -->
+        <div class="polvo-container" id="polvo-container"></div>
+    </div>
+
+    <!-- Fundo -->
+    <img src="imagens/fundo.png" alt="Fundo" class="fundo-img">
+
+    <!-- Audio -->
+    <audio id="musica" loop>
+        <source src="musica/musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Botão de Som -->
+    <div class="btn-som" id="btn-som">
+        <span class="som-icon">🔊</span>
+        <span class="som-texto">Clique na tela pra tocar</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
